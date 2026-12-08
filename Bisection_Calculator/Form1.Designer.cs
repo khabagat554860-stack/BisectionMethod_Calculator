@@ -281,9 +281,9 @@
             lblMaxIter.ForeColor = Color.FromArgb(15, 29, 74);
             lblMaxIter.Location = new Point(18, 285);
             lblMaxIter.Name = "lblMaxIter";
-            lblMaxIter.Size = new Size(119, 15);
+            lblMaxIter.Size = new Size(120, 15);
             lblMaxIter.TabIndex = 8;
-            lblMaxIter.Text = "Maximum iterations";
+            lblMaxIter.Text = "Maximum Iterations";
             // 
             // lblAbserror
             // 
@@ -625,9 +625,9 @@
             lblTitleFRoot.ForeColor = Color.FromArgb(100, 116, 139);
             lblTitleFRoot.Location = new Point(12, 8);
             lblTitleFRoot.Name = "lblTitleFRoot";
-            lblTitleFRoot.Size = new Size(45, 17);
+            lblTitleFRoot.Size = new Size(37, 17);
             lblTitleFRoot.TabIndex = 0;
-            lblTitleFRoot.Text = "f(root)";
+            lblTitleFRoot.Text = "f(xm)";
             // 
             // pnlApproxRoot
             // 
@@ -659,9 +659,9 @@
             lblApproxRoot.ForeColor = Color.FromArgb(100, 116, 139);
             lblApproxRoot.Location = new Point(12, 8);
             lblApproxRoot.Name = "lblApproxRoot";
-            lblApproxRoot.Size = new Size(112, 17);
+            lblApproxRoot.Size = new Size(144, 17);
             lblApproxRoot.TabIndex = 0;
-            lblApproxRoot.Text = "Approximate root";
+            lblApproxRoot.Text = "Approximate Root (xm)";
             // 
             // Form1
             // 

@@ -21,6 +21,7 @@ namespace Bisection_Calculator
 
         }
 
+
         private void btnCalculate_Click(object sender, EventArgs e)
         {
             try
@@ -41,6 +42,7 @@ namespace Bisection_Calculator
                 int maxIter = (int)numMaxIter.Value;
 
                 _lastResult = BisectionSolver.Solve(eq, x1, x2, tol, maxIter);
+
                 RefreshDisplayPrecision();
             }
             catch (Exception ex)
